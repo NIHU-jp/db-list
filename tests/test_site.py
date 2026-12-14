@@ -70,6 +70,10 @@ class SiteTests(unittest.TestCase):
         for lang, label in [('ja','名称・説明・機関名から検索'),('en','Search names, descriptions and institutes')]:
             with self.subTest(lang=lang):
                 doc=html.fromstring(render(self.root,lang,REPOSITORY))
+                notice=doc.xpath('//aside[@class="site-notice"]')[0]
+                self.assertIn(WORDS[lang]['notice_title'], notice.text_content())
+                self.assertEqual(notice.xpath('.//a/@href'), ['https://bridge.nihu.jp/database_list'])
+                self.assertEqual(notice.xpath('.//button/@aria-label'), [WORDS[lang]['notice_close']])
                 self.assertFalse(doc.xpath('//*[@data-language-switch]'))
                 field=doc.get_element_by_id('directory-query')
                 self.assertEqual(field.get('type'),'search')

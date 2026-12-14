@@ -37,6 +37,9 @@ WORDS = {
   all_count_prefix='全 ', list_count_prefix='データベース一覧（', count_suffix=' 件', mobile_count_end='）',
   nihu_lang='ja', nihu_logo='jp', nihu_name='人間文化研究機構',
   no_description='この項目の概要は未整備です。収録内容と利用条件は、提供元の公開サイトをご確認ください。',
+  notice_label='サイトについてのお知らせ', notice_title='このサイトは実験版です',
+  notice_text='現在の正式なデータベース一覧は、nihuBridgeで公開しています。最新の情報は正式版をご確認ください。',
+  notice_link='正式版のデータベース一覧を見る', notice_close='お知らせを閉じる',
   copy_label='この項目のリンクをコピー', copied_label='コピーしました', url_label='公開サイト', subjects_label='関連キーワード'),
  'en': dict(page_title='Databases and Datasets of NIHU Institutions', heading='Databases and Datasets of NIHU Institutions',
   meta_description='Explore databases from the six institutes and headquarters of the National Institutes for the Humanities.',
@@ -57,6 +60,9 @@ WORDS = {
   all_count_prefix='All ', list_count_prefix='See list (', count_suffix=' cases', mobile_count_end=')',
   nihu_lang='en', nihu_logo='en', nihu_name='National Institutes for the Humanities',
   no_description='An overview has not yet been prepared for this entry. Please visit the provider’s website for coverage and terms of use.',
+  notice_label='Site notice', notice_title='This is an experimental site',
+  notice_text='The official database directory is on nihuBridge. Please use the official site for current information.',
+  notice_link='View the official database directory', notice_close='Dismiss this notice',
   copy_label='Copy link to this entry', copied_label='Copied', url_label='Website', subjects_label='Keywords'),
 }
 

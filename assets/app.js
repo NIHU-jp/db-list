@@ -1,5 +1,13 @@
 'use strict';
 (() => {
+  const notice = document.querySelector('.site-notice');
+  const noticeClose = notice.querySelector('.site-notice-close');
+  try { notice.hidden = sessionStorage.getItem('directory-notice-dismissed') === '1'; } catch { /* Storage may be unavailable. */ }
+  noticeClose.hidden = false;
+  noticeClose.addEventListener('click', () => {
+    notice.hidden = true;
+    try { sessionStorage.setItem('directory-notice-dismissed', '1'); } catch { /* Dismiss for this page only. */ }
+  });
   const dialog = document.querySelector('#resource-dialog');
   const body = document.querySelector('#dialog-body');
   const institutionDetails = [...document.querySelectorAll('.institution-details')];

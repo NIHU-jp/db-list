@@ -16,6 +16,10 @@
     <nav class="breadcrumb" aria-label="$breadcrumb_label"><ol><li><a href="https://bridge.nihu.jp/">$top_label</a></li><li aria-current="page">$page_title</li></ol></nav>
     <div class="directory-shell">
       <div class="page-heading"><h1 id="page-heading">$page_title</h1></div>
+      <aside class="site-notice" aria-label="$notice_label">
+        <div class="site-notice-content"><strong>$notice_title</strong><p>$notice_text</p><a href="https://bridge.nihu.jp/database_list">$notice_link <span aria-hidden="true">↗</span></a></div>
+        <button type="button" class="site-notice-close" aria-label="$notice_close" hidden>×</button>
+      </aside>
       <div class="directory-search" role="search" aria-label="$finder_label" hidden>
         <label class="sr-only" for="directory-query">$search_label</label>
         <input id="directory-query" type="search" placeholder="$search_label" aria-describedby="search-help" aria-controls="institution-sections" autocomplete="off">
